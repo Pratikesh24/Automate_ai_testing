@@ -1,0 +1,46 @@
+Bug Report Log - Agentic AI Framework Testing
+================================================
+
+Template:
+---------
+Bug ID: AUTO-[###]
+Test Case Reference: [TC-ID]
+Title: [Brief description of bug]
+Severity: CRITICAL | HIGH | MEDIUM | LOW
+Date Reported: [YYYY-MM-DD]
+Status: OPEN | IN_PROGRESS | CLOSED | DEFERRED
+Reporter: [Name]
+
+[Detailed description]
+
+Steps to Reproduce:
+1. [Step 1]
+2. [Step 2]
+3. [Step 3]
+
+Expected Result:
+[What should happen]
+
+Actual Result:
+[What actually happened]
+
+Environment:
+- OS: Windows 11
+- Python: 3.13.12
+- Streamlit: 1.56.0
+- LangChain: [version]
+- LangGraph: [version]
+- Browser: [Chrome/Firefox/Safari]
+
+Attachments:
+- Screenshot/Video: [Link or filename]
+- Error Log: [Error message/traceback]
+
+Additional Notes:
+[Any other relevant information]
+
+---
+
+BUGS FOUND DURING TESTING:
+==========================
+
